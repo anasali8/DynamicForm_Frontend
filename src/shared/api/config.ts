@@ -1,4 +1,4 @@
-const DEFAULT_API_BASE_URL = 'https://localhost:7123/'
+const DEFAULT_API_BASE_URL = 'https://dynamicformapi.azurewebsites.net'
 
 const environmentBaseUrl = import.meta.env.VITE_API_BASE_URL as
   | string
