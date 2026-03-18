@@ -1,0 +1,221 @@
+.builder-page {
+  gap: 1rem;
+}
+
+.builder-readonly-note {
+  border: 1px solid rgba(250, 204, 21, 0.45);
+  background: rgba(120, 53, 15, 0.25);
+  color: #fde68a;
+  border-radius: var(--radius-sm);
+  padding: 0.75rem;
+}
+
+.builder-grid {
+  display: grid;
+  grid-template-columns: minmax(280px, 380px) minmax(0, 1fr);
+  gap: 1rem;
+}
+
+.builder-pane {
+  border: 1px solid var(--color-border);
+  background:
+    linear-gradient(180deg, rgba(0, 62, 49, 0.08), transparent),
+    rgba(9, 14, 14, 0.72);
+  border-radius: var(--radius-lg);
+  padding: 0.9rem;
+  display: grid;
+  gap: 0.85rem;
+  transition: border-color 170ms ease;
+}
+
+.builder-pane:hover {
+  border-color: rgba(115, 255, 217, 0.26);
+}
+
+.builder-pane-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.builder-pane-header h2 {
+  margin: 0;
+}
+
+.builder-field-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.builder-field-item {
+  border: 1px solid rgba(223, 228, 227, 0.18);
+  border-radius: var(--radius-sm);
+  padding: 0.55rem;
+  display: grid;
+  gap: 0.45rem;
+  background: rgba(255, 255, 255, 0.01);
+  transition: border-color 160ms ease, background-color 160ms ease;
+}
+
+.builder-field-item:hover {
+  border-color: rgba(223, 228, 227, 0.34);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.builder-field-item.selected {
+  border-color: rgba(115, 255, 217, 0.42);
+  background: rgba(0, 62, 49, 0.26);
+}
+
+.builder-field-item-main {
+  border: none;
+  background: transparent;
+  color: var(--color-white);
+  text-align: left;
+  cursor: pointer;
+  display: grid;
+  gap: 0.3rem;
+  padding: 0;
+}
+
+.builder-field-label {
+  font-weight: 600;
+}
+
+.builder-field-meta {
+  display: flex;
+  gap: 0.45rem;
+  flex-wrap: wrap;
+  color: var(--color-light-gray);
+  font-size: 0.85rem;
+}
+
+.builder-field-actions {
+  display: flex;
+  gap: 0.45rem;
+  justify-content: flex-end;
+}
+
+.builder-order-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.builder-editor-form {
+  display: grid;
+  gap: 0.85rem;
+}
+
+.builder-editor-grid {
+  display: grid;
+  gap: 0.65rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.builder-inline-checkbox {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.builder-config-section {
+  border: 1px solid rgba(223, 228, 227, 0.2);
+  border-radius: var(--radius-sm);
+  padding: 0.75rem;
+  display: grid;
+  gap: 0.65rem;
+  background: rgba(0, 0, 0, 0.16);
+}
+
+.builder-config-section h3 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.builder-options-block {
+  display: grid;
+  gap: 0.55rem;
+}
+
+.builder-options-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.builder-options-header h4 {
+  margin: 0;
+}
+
+.builder-options-list {
+  display: grid;
+  gap: 0.45rem;
+}
+
+.builder-option-row {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.4rem;
+}
+
+.builder-option-row input {
+  border: 1px solid rgba(223, 228, 227, 0.45);
+  border-radius: var(--radius-sm);
+  background: rgba(0, 0, 0, 0.2);
+  color: var(--color-white);
+  padding: 0.45rem 0.55rem;
+}
+
+.builder-config-json {
+  width: 100%;
+  resize: vertical;
+  border: 1px solid rgba(223, 228, 227, 0.45);
+  border-radius: var(--radius-sm);
+  background: rgba(0, 0, 0, 0.2);
+  color: var(--color-white);
+  padding: 0.55rem 0.65rem;
+  font-family: var(--font-numeric);
+}
+
+.builder-editor-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+}
+
+.builder-preview-pane {
+  border: 1px solid var(--color-border);
+  background:
+    linear-gradient(180deg, rgba(0, 62, 49, 0.08), transparent),
+    rgba(9, 14, 14, 0.72);
+  border-radius: var(--radius-lg);
+  padding: 1rem;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.builder-preview-pane h2 {
+  margin: 0;
+}
+
+@media (max-width: 1100px) {
+  .builder-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .builder-option-row {
+    grid-template-columns: 1fr;
+  }
+
+  .builder-editor-grid {
+    grid-template-columns: 1fr;
+  }
+}

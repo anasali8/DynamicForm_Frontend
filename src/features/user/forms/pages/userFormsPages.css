@@ -1,0 +1,82 @@
+.user-page {
+  gap: 1rem;
+  width: min(1100px, 100%);
+  margin: 0 auto;
+}
+
+.user-forms-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.user-form-card {
+  border: 1px solid var(--color-border);
+  background:
+    linear-gradient(180deg, rgba(0, 62, 49, 0.1), transparent),
+    rgba(9, 14, 14, 0.7);
+  border-radius: var(--radius-lg);
+  padding: 1rem;
+  display: grid;
+  gap: 0.7rem;
+  box-shadow: var(--shadow-inset);
+  transition: transform 180ms ease, border-color 180ms ease;
+}
+
+.user-form-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(115, 255, 217, 0.35);
+}
+
+.user-form-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.5rem;
+}
+
+.user-form-card-header h2 {
+  margin: 0;
+}
+
+.user-form-card p {
+  margin: 0;
+  color: var(--color-muted);
+}
+
+.user-runner-card {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.user-id-field {
+  max-width: 340px;
+}
+
+.user-submit-success {
+  border: 1px solid rgba(52, 211, 153, 0.5);
+  background: rgba(6, 78, 59, 0.45);
+  border-radius: 12px;
+  padding: 1rem;
+  display: grid;
+  gap: 0.65rem;
+  box-shadow: var(--shadow-inset);
+}
+
+.user-submit-success h2 {
+  margin: 0;
+}
+
+.user-submit-success p {
+  margin: 0;
+}
+
+@media (max-width: 920px) {
+  .user-forms-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .user-page {
+    width: 100%;
+  }
+}

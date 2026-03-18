@@ -1,0 +1,139 @@
+.submissions-filter-card {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.submissions-filter-form {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.submissions-filter-form .admin-form-field {
+  width: min(340px, 100%);
+}
+
+.submissions-summary {
+  margin: 0;
+  color: var(--color-muted);
+}
+
+.submission-row-clickable {
+  cursor: pointer;
+}
+
+.submission-row-clickable:focus-visible {
+  outline: 2px solid rgba(115, 255, 217, 0.7);
+  outline-offset: -2px;
+}
+
+.submission-preview {
+  color: var(--color-muted);
+  font-size: 0.9rem;
+}
+
+.submission-meta-card {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.submission-meta-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.65rem;
+}
+
+.submission-meta-grid > div {
+  border: 1px solid rgba(223, 228, 227, 0.18);
+  border-radius: var(--radius-sm);
+  padding: 0.55rem;
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.submission-meta-grid p {
+  margin: 0.25rem 0 0;
+  color: var(--color-muted);
+}
+
+.submission-groups-grid {
+  display: grid;
+  gap: 0.95rem;
+}
+
+.submission-group-card {
+  border: 1px solid var(--color-border);
+  background:
+    linear-gradient(180deg, rgba(0, 62, 49, 0.1), transparent),
+    rgba(9, 14, 14, 0.72);
+  border-radius: var(--radius-lg);
+  padding: 1rem;
+  display: grid;
+  gap: 0.75rem;
+  transition: border-color 160ms ease;
+}
+
+.submission-group-card:hover {
+  border-color: rgba(115, 255, 217, 0.33);
+}
+
+.submission-group-header h3 {
+  margin: 0;
+}
+
+.submission-group-fields {
+  display: grid;
+  gap: 0.6rem;
+}
+
+.submission-field-row {
+  border: 1px solid rgba(223, 228, 227, 0.18);
+  border-radius: var(--radius-sm);
+  padding: 0.75rem;
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  background: rgba(255, 255, 255, 0.015);
+  transition: background-color 150ms ease;
+}
+
+.submission-field-row:hover {
+  background: rgba(255, 255, 255, 0.035);
+}
+
+.submission-field-row h4 {
+  margin: 0;
+}
+
+.submission-field-row p {
+  margin: 0.25rem 0;
+}
+
+.submission-field-row small {
+  color: var(--color-muted);
+}
+
+.submission-field-meta {
+  display: grid;
+  gap: 0.25rem;
+  text-align: right;
+  color: var(--color-muted);
+  font-size: 0.85rem;
+}
+
+@media (max-width: 1080px) {
+  .submission-meta-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .submission-meta-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .submission-field-meta {
+    text-align: left;
+  }
+}

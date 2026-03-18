@@ -1,0 +1,53 @@
+.lookup-details-page {
+  gap: 1rem;
+}
+
+.lookup-metadata-card {
+  display: grid;
+  gap: 0.95rem;
+}
+
+.lookup-metadata-grid {
+  display: grid;
+  gap: 0.75rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.lookup-meta-inline {
+  display: flex;
+  gap: 0.9rem;
+  flex-wrap: wrap;
+  color: var(--color-muted);
+  font-size: 0.9rem;
+}
+
+.lookup-add-item-form {
+  display: grid;
+  gap: 0.55rem;
+  grid-template-columns: 1.1fr 1.2fr 0.7fr 1fr auto;
+}
+
+.lookup-add-item-form input {
+  border: 1px solid rgba(223, 228, 227, 0.36);
+  border-radius: var(--radius-sm);
+  background: rgba(10, 15, 15, 0.64);
+  color: var(--color-white);
+  padding: 0.55rem 0.65rem;
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+.lookup-add-item-form input:focus {
+  border-color: rgba(115, 255, 217, 0.6);
+  box-shadow: 0 0 0 3px rgba(115, 255, 217, 0.2);
+  outline: none;
+}
+
+@media (max-width: 1040px) {
+  .lookup-metadata-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .lookup-add-item-form {
+    grid-template-columns: 1fr;
+  }
+}

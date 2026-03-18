@@ -1,0 +1,123 @@
+.dynamic-form-root {
+  display: grid;
+  gap: 0.95rem;
+}
+
+.dynamic-form-group {
+  display: grid;
+  gap: 0.7rem;
+  border: 1px solid rgba(223, 228, 227, 0.2);
+  border-radius: var(--radius-md);
+  background: rgba(0, 0, 0, 0.18);
+  padding: 0.85rem;
+}
+
+.dynamic-form-group-title {
+  margin: 0;
+  font-size: 1rem;
+  color: var(--color-muted);
+  letter-spacing: 0.01em;
+  text-transform: capitalize;
+}
+
+.dynamic-form-group-fields {
+  display: grid;
+  gap: 0.72rem;
+}
+
+.dynamic-form-field-shell {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.dynamic-form-field-shell.is-invalid .dynamic-form-field-label {
+  color: #fecaca;
+}
+
+.dynamic-form-field-label {
+  color: var(--color-muted);
+  font-size: 0.88rem;
+}
+
+.dynamic-form-field-error {
+  color: #fecaca;
+}
+
+.dynamic-form-input {
+  width: 100%;
+  border: 1px solid rgba(223, 228, 227, 0.36);
+  border-radius: var(--radius-sm);
+  background: rgba(10, 15, 15, 0.64);
+  color: var(--color-white);
+  padding: 0.56rem 0.66rem;
+  transition: border-color 150ms ease, box-shadow 150ms ease, background-color 150ms ease;
+}
+
+.dynamic-form-input::placeholder {
+  color: rgba(223, 228, 227, 0.46);
+}
+
+.dynamic-form-input:hover {
+  border-color: rgba(223, 228, 227, 0.55);
+}
+
+.dynamic-form-input:focus {
+  border-color: rgba(115, 255, 217, 0.6);
+  box-shadow: 0 0 0 3px rgba(115, 255, 217, 0.2);
+  outline: none;
+}
+
+.dynamic-form-input.is-invalid {
+  border-color: rgba(248, 113, 113, 0.72);
+  box-shadow: 0 0 0 2px rgba(248, 113, 113, 0.2);
+  background: rgba(127, 29, 29, 0.22);
+}
+
+.dynamic-form-textarea {
+  min-height: 88px;
+  resize: vertical;
+}
+
+.dynamic-form-select[multiple] {
+  min-height: 110px;
+}
+
+.dynamic-form-checkbox-row {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  color: var(--color-light-gray);
+}
+
+.dynamic-form-checkbox {
+  width: auto;
+  min-width: 1rem;
+}
+
+.dynamic-form-radio-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.dynamic-form-radio-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.36rem;
+  padding: 0.34rem 0.56rem;
+  border: 1px solid rgba(223, 228, 227, 0.24);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.dynamic-form-radio {
+  width: auto;
+  min-width: 0;
+  padding: 0;
+}
+
+@media (max-width: 760px) {
+  .dynamic-form-group {
+    padding: 0.72rem;
+  }
+}
